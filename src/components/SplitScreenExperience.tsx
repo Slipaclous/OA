@@ -346,10 +346,10 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
         setGuestsCount={setGuestsCount}
       />
 
-      {/* DISPOSITION DESKTOP : Volet texte qui défile à gauche, Volet photo fixe (sticky) à droite */}
-      <div className="hidden lg:flex lg:flex-row-reverse min-h-screen pt-0 items-start">
+      {/* DISPOSITION DESKTOP : Volet photo fixe (sticky) à gauche, Volet texte qui défile à droite */}
+      <div className="hidden lg:flex min-h-screen pt-0 items-start">
         {/* ========================================================
-            VOLET PHOTO FIXE (DESKTOP) : Reste collé à l'écran (sticky) à droite
+            VOLET PHOTO FIXE (DESKTOP) : Reste collé à l'écran (sticky) à GAUCHE
            ======================================================== */}
         <div className="hidden lg:block lg:w-1/2 lg:h-screen lg:sticky lg:top-0 p-8 xl:p-12 self-start">
           <div className="relative w-full h-full rounded-3xl overflow-hidden shadow-2xl border border-white bg-neutral-900 group">
