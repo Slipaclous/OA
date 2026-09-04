@@ -131,7 +131,7 @@ export function MobileAppleScrollytelling({
         {/* Vue 1 : Photo seule avec légende */}
         <div className="h-[100dvh] w-full flex flex-col justify-end p-6 pb-16 text-white pointer-events-none">
           <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-            Chapitre 01 • Lookbook
+            Lookbook
           </span>
           <p className="font-serif italic text-xl text-white/95 max-w-xs">
             {chapters[0].imageCaption}
@@ -191,7 +191,7 @@ export function MobileAppleScrollytelling({
         {/* Vue 1 : Photo seule avec légende */}
         <div className="h-[100dvh] w-full flex flex-col justify-end p-6 pb-16 text-white pointer-events-none">
           <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-            Chapitre 02 • Lookbook
+            Lookbook
           </span>
           <p className="font-serif italic text-xl text-white/95 max-w-xs">
             {chapters[1].imageCaption}
@@ -207,11 +207,7 @@ export function MobileAppleScrollytelling({
           <div className="space-y-6 text-white max-w-md mx-auto w-full">
             <div className="space-y-2">
               <div className="flex items-center gap-3">
-                <span className="text-xs uppercase tracking-[0.3em] text-white/75 font-semibold font-sans">
-                  Chapitre 02
-                </span>
-                <div className="h-[1px] w-8 bg-white/30" />
-                <span className="text-xs uppercase tracking-[0.2em] text-white/60 font-sans">
+                <span className="text-xs uppercase tracking-[0.25em] text-white/75 font-semibold font-sans">
                   L&apos;Horizon
                 </span>
               </div>
@@ -256,7 +252,7 @@ export function MobileAppleScrollytelling({
         {/* Vue 1 : Photo seule avec légende */}
         <div className="h-[100dvh] w-full flex flex-col justify-end p-6 pb-16 text-white pointer-events-none">
           <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-            Chapitre 03 • Lookbook
+            Lookbook
           </span>
           <p className="font-serif italic text-xl text-white/95 max-w-xs">
             {chapters[2].imageCaption}
@@ -272,11 +268,7 @@ export function MobileAppleScrollytelling({
           <div className="space-y-5 text-white max-w-md mx-auto w-full">
             <div className="space-y-1">
               <div className="flex items-center gap-3">
-                <span className="text-xs uppercase tracking-[0.3em] text-white/75 font-semibold font-sans">
-                  Chapitre 03
-                </span>
-                <div className="h-[1px] w-8 bg-white/30" />
-                <span className="text-xs uppercase tracking-[0.2em] text-white/60 font-sans">
+                <span className="text-xs uppercase tracking-[0.25em] text-white/75 font-semibold font-sans">
                   Déroulé
                 </span>
               </div>
@@ -364,7 +356,7 @@ export function MobileAppleScrollytelling({
         {/* Vue 1 : Photo seule avec légende */}
         <div className="h-[100dvh] w-full flex flex-col justify-end p-6 pb-16 text-white pointer-events-none">
           <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-            Chapitre 04 • Lookbook
+            Lookbook
           </span>
           <p className="font-serif italic text-xl text-white/95 max-w-xs">
             {chapters[3].imageCaption}
@@ -380,11 +372,7 @@ export function MobileAppleScrollytelling({
           <div className="space-y-5 text-white max-w-md mx-auto w-full">
             <div className="space-y-1">
               <div className="flex items-center gap-3">
-                <span className="text-xs uppercase tracking-[0.3em] text-white/75 font-semibold font-sans">
-                  Chapitre 04
-                </span>
-                <div className="h-[1px] w-8 bg-white/30" />
-                <span className="text-xs uppercase tracking-[0.2em] text-white/60 font-sans">
+                <span className="text-xs uppercase tracking-[0.25em] text-white/75 font-semibold font-sans">
                   Attentions
                 </span>
               </div>
@@ -451,7 +439,7 @@ export function MobileAppleScrollytelling({
         {/* Vue 1 : Photo seule avec légende */}
         <div className="h-[100dvh] w-full flex flex-col justify-end p-6 pb-16 text-white pointer-events-none">
           <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-            Chapitre 05 • Lookbook
+            Lookbook
           </span>
           <p className="font-serif italic text-xl text-white/95 max-w-xs">
             {chapters[4]?.imageCaption || "Nous avons hâte de vous retrouver."}
@@ -467,11 +455,7 @@ export function MobileAppleScrollytelling({
           <div className="space-y-4 text-white max-w-md mx-auto w-full">
             <div className="space-y-1">
               <div className="flex items-center gap-3">
-                <span className="text-xs uppercase tracking-[0.3em] text-white/75 font-semibold font-sans">
-                  Chapitre 05
-                </span>
-                <div className="h-[1px] w-8 bg-white/30" />
-                <span className="text-xs uppercase tracking-[0.2em] text-white/60 font-sans">
+                <span className="text-xs uppercase tracking-[0.25em] text-white/75 font-semibold font-sans">
                   Confirmation
                 </span>
               </div>

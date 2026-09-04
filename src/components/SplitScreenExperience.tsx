@@ -193,7 +193,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
           src: m.url,
           alt: m.caption || `Photo ${idx + 1}`,
           caption: m.caption || `Cliché ${idx + 1} • Shooting Anthony & Ophélie`,
-          tag: m.chapter ? `Chapitre 0${m.chapter}` : `Planche 0${idx + 1}`,
+          tag: m.chapter && chapters[m.chapter - 1] ? chapters[m.chapter - 1].title : `Shooting`,
         }))
       : galleryPhotos;
 
@@ -399,7 +399,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                 <div className="absolute bottom-8 left-8 right-8 flex items-end justify-between text-white z-20">
                   <div>
                     <span className="text-[11px] font-sans font-semibold tracking-[0.3em] uppercase text-white/70 block mb-1">
-                      Chapitre {ch.number} • Cliché du Shooting
+                      Cliché du Shooting
                     </span>
                     <p className="font-serif italic text-xl text-white/95">
                       {ch.imageCaption}
@@ -446,7 +446,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
               <div className="absolute bottom-12 left-6 right-6 flex items-end justify-between text-white pointer-events-none">
                 <div>
                   <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-                    Chapitre 01 • Lookbook
+                    Lookbook
                   </span>
                   <p className="font-serif italic text-lg text-white/95">
                     {dynamicChapters[0].imageCaption}
@@ -464,11 +464,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
               <div className="rounded-3xl p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card lg:shadow-2xl space-y-6">
                 <div className="space-y-3">
                   <div className="flex items-center gap-3">
-                    <span className="text-xs uppercase tracking-[0.3em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
-                      Chapitre 01
-                    </span>
-                    <div className="h-[1px] w-8 bg-white/30 lg:bg-black/15" />
-                    <span className="text-xs uppercase tracking-[0.2em] text-white/60 lg:text-[#949BA5] font-sans">
+                    <span className="text-xs uppercase tracking-[0.25em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
                       {config?.invitationSubtitle || "Invitation"}
                     </span>
                   </div>
@@ -528,7 +524,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
               <div className="absolute bottom-12 left-6 right-6 flex items-end justify-between text-white pointer-events-none">
                 <div>
                   <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-                    Chapitre 02 • Lookbook
+                    Lookbook
                   </span>
                   <p className="font-serif italic text-lg text-white/95">
                     {dynamicChapters[1].imageCaption}
@@ -546,11 +542,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
               <div className="rounded-3xl p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card lg:shadow-2xl space-y-6">
                 <div className="space-y-2">
                   <div className="flex items-center gap-3">
-                    <span className="text-xs uppercase tracking-[0.3em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
-                      Chapitre 02
-                    </span>
-                    <div className="h-[1px] w-8 bg-white/30 lg:bg-black/15" />
-                    <span className="text-xs uppercase tracking-[0.2em] text-white/60 lg:text-[#949BA5] font-sans">
+                    <span className="text-xs uppercase tracking-[0.25em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
                       L&apos;Horizon
                     </span>
                   </div>
@@ -609,7 +601,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
               <div className="absolute bottom-12 left-6 right-6 flex items-end justify-between text-white pointer-events-none">
                 <div>
                   <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-                    Chapitre 03 • Lookbook
+                    Lookbook
                   </span>
                   <p className="font-serif italic text-lg text-white/95">
                     {dynamicChapters[2].imageCaption}
@@ -627,11 +619,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
               <div className="rounded-3xl p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card lg:shadow-2xl space-y-6">
                 <div className="space-y-2">
                   <div className="flex items-center gap-3">
-                    <span className="text-xs uppercase tracking-[0.3em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
-                      Chapitre 03
-                    </span>
-                    <div className="h-[1px] w-8 bg-white/30 lg:bg-black/15" />
-                    <span className="text-xs uppercase tracking-[0.2em] text-white/60 lg:text-[#949BA5] font-sans">
+                    <span className="text-xs uppercase tracking-[0.25em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
                       Déroulé
                     </span>
                   </div>
@@ -743,7 +731,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
               <div className="absolute bottom-12 left-6 right-6 flex items-end justify-between text-white pointer-events-none">
                 <div>
                   <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-                    Chapitre 04 • Lookbook
+                    Lookbook
                   </span>
                   <p className="font-serif italic text-lg text-white/95">
                     {dynamicChapters[3].imageCaption}
@@ -761,11 +749,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
               <div className="rounded-3xl p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card lg:shadow-2xl space-y-6">
                 <div className="space-y-2">
                   <div className="flex items-center gap-3">
-                    <span className="text-xs uppercase tracking-[0.3em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
-                      Chapitre 04
-                    </span>
-                    <div className="h-[1px] w-8 bg-white/30 lg:bg-black/15" />
-                    <span className="text-xs uppercase tracking-[0.2em] text-white/60 lg:text-[#949BA5] font-sans">
+                    <span className="text-xs uppercase tracking-[0.25em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
                       Attentions
                     </span>
                   </div>
@@ -853,7 +837,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
               <div className="absolute bottom-12 left-6 right-6 flex items-end justify-between text-white pointer-events-none">
                 <div>
                   <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-                    Chapitre 05 • Lookbook
+                    Lookbook
                   </span>
                   <p className="font-serif italic text-lg text-white/95">
                     {dynamicChapters[4]?.imageCaption || "Nous avons hâte de vous retrouver."}
@@ -871,11 +855,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
               <div className="rounded-3xl p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card lg:shadow-2xl space-y-6">
                 <div className="space-y-2">
                   <div className="flex items-center gap-3">
-                    <span className="text-xs uppercase tracking-[0.3em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
-                      Chapitre 05
-                    </span>
-                    <div className="h-[1px] w-8 bg-white/30 lg:bg-black/15" />
-                    <span className="text-xs uppercase tracking-[0.2em] text-white/60 lg:text-[#949BA5] font-sans">
+                    <span className="text-xs uppercase tracking-[0.25em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
                       Confirmation
                     </span>
                   </div>
