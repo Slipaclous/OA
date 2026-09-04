@@ -346,12 +346,12 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
         setGuestsCount={setGuestsCount}
       />
 
-      {/* DISPOSITION DESKTOP : Split-Screen interactif haute couture */}
-      <div className="hidden lg:flex min-h-screen pt-0 overflow-x-hidden">
+      {/* DISPOSITION DESKTOP : Volet texte qui défile à gauche, Volet photo fixe (sticky) à droite */}
+      <div className="hidden lg:flex lg:flex-row-reverse min-h-screen pt-0 items-start">
         {/* ========================================================
-            VOLET GAUCHE (DESKTOP) : Le Lookbook Photo Fixe & Immersif
+            VOLET PHOTO FIXE (DESKTOP) : Reste collé à l'écran (sticky) à droite
            ======================================================== */}
-        <div className="hidden lg:block lg:w-1/2 lg:h-screen lg:sticky lg:top-0 p-8 xl:p-12">
+        <div className="hidden lg:block lg:w-1/2 lg:h-screen lg:sticky lg:top-0 p-8 xl:p-12 self-start">
           <div className="relative w-full h-full rounded-3xl overflow-hidden shadow-2xl border border-white bg-neutral-900 group">
             {/* Ligne d'avancement verticale discrète */}
             <div className="absolute top-8 left-8 z-30 flex flex-col gap-2">
