@@ -28,9 +28,6 @@ export function DressCodeSection({
   return (
     <div className={`space-y-4 ${isDark ? "" : "pt-6 border-t border-black/[0.06]"}`}>
       <div className="space-y-1.5">
-        <span className={`text-[10px] font-semibold tracking-[0.3em] uppercase font-sans ${isDark ? "text-white/70" : "text-[#5C626C]"}`}>
-          Atmosphère & Style
-        </span>
         <h3 className={`font-serif text-2xl sm:text-3xl font-normal ${isDark ? "text-white" : "text-[#121316]"}`}>
           {title}
         </h3>
@@ -47,20 +44,20 @@ export function DressCodeSection({
           ? "bg-white/10 border-white/15 text-white"
           : "emboss-card border-white text-[#121316]"
       }`}>
-        <span className={`text-[10px] font-sans uppercase tracking-[0.25em] font-semibold block ${isDark ? "text-white/70" : "text-[#5C626C]"}`}>
-          Nuances Suggérées
+        <span className={`text-xs font-sans font-semibold block ${isDark ? "text-white/70" : "text-[#5C626C]"}`}>
+          Nuances suggérées
         </span>
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="grid grid-cols-[repeat(auto-fill,minmax(64px,1fr))] items-start gap-x-2 gap-y-4">
           {parsedColors.map((color) => (
-            <div key={color.name} className="flex flex-col items-center gap-1.5">
+            <div key={color.name} className="flex flex-col items-center gap-1.5 min-w-0">
               <div
-                className={`w-10 h-10 rounded-full transition-transform hover:scale-105 ${
+                className={`w-10 h-10 shrink-0 rounded-full transition-transform hover:scale-105 ${
                   color.border ? "border border-neutral-300" : ""
                 }`}
                 style={{ backgroundColor: color.hex }}
                 title={color.name}
               />
-              <span className="text-xs text-[#949BA5] font-sans font-medium text-center max-w-[65px]">
+              <span className="text-xs text-[#949BA5] font-sans font-medium text-center leading-tight">
                 {color.name}
               </span>
             </div>
