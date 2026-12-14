@@ -68,6 +68,7 @@ Refus catégorique des interfaces génériques d'IA sans âme, prévisibles et s
 18. **Serif italic accents** (mot unique en italique serif au milieu d'un titre sans-serif pour faire faussement sophistiqué).
 19. **Space Grotesk + Instrument Serif combo** (le duo typographique cliché et omniprésent des templates IA).
 20. **Grain over a gradient** (texture de bruit/grain posée par-dessus un dégradé).
+21. **Badge à outrance** (les badges au dessus des titres etc) 
 
 ### A. Initialisation d'un Projet : Questionnaire de Cadrage
 Au lancement d'un nouveau projet UI, poser un court questionnaire structuré pour fixer la DA :
