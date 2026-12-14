@@ -158,12 +158,12 @@ export function AdminDashboardClient({
   return (
     <main className="min-h-screen bg-[#F5F6F8] p-4 sm:p-8 md:p-12 max-w-7xl mx-auto space-y-8">
       {/* HEADER ULTRA CHIC & COMPACT */}
-      <header className="emboss-card rounded-3xl p-6 md:p-8 border border-white flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <header className="emboss-card rounded-[4px] p-6 md:p-8 border border-white flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div>
           <div className="flex items-center gap-3 mb-2">
             <Link
               href="/"
-              className="px-3 py-1.5 rounded-xl convex-btn text-[11px] font-sans uppercase tracking-wider font-semibold text-[#5C626C] hover:text-[#121316] flex items-center gap-1.5 transition-all"
+              className="px-3 py-1.5 rounded-[2px] convex-btn text-[11px] font-sans uppercase tracking-wider font-semibold text-[#5C626C] hover:text-[#121316] flex items-center gap-1.5 transition-all"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               Retour au site
@@ -185,7 +185,7 @@ export function AdminDashboardClient({
           <button
             onClick={exportCsv}
             disabled={rsvps.length === 0}
-            className="px-5 py-3 rounded-2xl convex-btn text-xs uppercase tracking-wider font-semibold text-[#121316] flex items-center gap-2 cursor-pointer disabled:opacity-50"
+            className="px-5 py-3 rounded-[4px] convex-btn text-xs uppercase tracking-wider font-semibold text-[#121316] flex items-center gap-2 cursor-pointer disabled:opacity-50"
           >
             <Download className="w-4 h-4 text-[#5C626C]" />
             Exporter CSV Traiteur
@@ -195,7 +195,7 @@ export function AdminDashboardClient({
             href="/"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-5 py-3 rounded-2xl convex-dark-btn text-white text-xs uppercase tracking-wider font-semibold flex items-center gap-2 cursor-pointer"
+            className="px-5 py-3 rounded-[4px] convex-dark-btn text-white text-xs uppercase tracking-wider font-semibold flex items-center gap-2 cursor-pointer"
           >
             <Eye className="w-4 h-4" />
             Voir le site en direct
@@ -206,12 +206,12 @@ export function AdminDashboardClient({
       {/* METRIQUES CONVEXES DOCK */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
         {/* Total Invités */}
-        <div className="emboss-card rounded-3xl p-6 border border-white flex flex-col justify-between">
+        <div className="emboss-card rounded-[4px] p-6 border border-white flex flex-col justify-between">
           <div className="flex items-center justify-between text-[#5C626C]">
             <span className="text-xs uppercase tracking-wider font-semibold">
               Total Convives
             </span>
-            <div className="w-10 h-10 rounded-2xl convex-pill flex items-center justify-center">
+            <div className="w-10 h-10 rounded-[4px] convex-pill flex items-center justify-center">
               <Users className="w-5 h-5 text-[#121316]" />
             </div>
           </div>
@@ -226,12 +226,12 @@ export function AdminDashboardClient({
         </div>
 
         {/* Confirmations */}
-        <div className="emboss-card rounded-3xl p-6 border border-white flex flex-col justify-between">
+        <div className="emboss-card rounded-[4px] p-6 border border-white flex flex-col justify-between">
           <div className="flex items-center justify-between text-[#5C626C]">
             <span className="text-xs uppercase tracking-wider font-semibold">
               Confirmés
             </span>
-            <div className="w-10 h-10 rounded-2xl convex-pill flex items-center justify-center">
+            <div className="w-10 h-10 rounded-[4px] convex-pill flex items-center justify-center">
               <CheckCircle2 className="w-5 h-5 text-emerald-600" />
             </div>
           </div>
@@ -248,12 +248,12 @@ export function AdminDashboardClient({
         </div>
 
         {/* Désistements */}
-        <div className="emboss-card rounded-3xl p-6 border border-white flex flex-col justify-between">
+        <div className="emboss-card rounded-[4px] p-6 border border-white flex flex-col justify-between">
           <div className="flex items-center justify-between text-[#5C626C]">
             <span className="text-xs uppercase tracking-wider font-semibold">
               Absents
             </span>
-            <div className="w-10 h-10 rounded-2xl convex-pill flex items-center justify-center">
+            <div className="w-10 h-10 rounded-[4px] convex-pill flex items-center justify-center">
               <XCircle className="w-5 h-5 text-neutral-400" />
             </div>
           </div>
@@ -268,12 +268,12 @@ export function AdminDashboardClient({
         </div>
 
         {/* Total Réponses */}
-        <div className="emboss-card rounded-3xl p-6 border border-white flex flex-col justify-between">
+        <div className="emboss-card rounded-[4px] p-6 border border-white flex flex-col justify-between">
           <div className="flex items-center justify-between text-[#5C626C]">
             <span className="text-xs uppercase tracking-wider font-semibold">
               Photothèque
             </span>
-            <div className="w-10 h-10 rounded-2xl convex-pill flex items-center justify-center">
+            <div className="w-10 h-10 rounded-[4px] convex-pill flex items-center justify-center">
               <ImageIcon className="w-5 h-5 text-[#121316]" />
             </div>
           </div>
@@ -289,10 +289,10 @@ export function AdminDashboardClient({
       </div>
 
       {/* BARRE D'ONGLETS CONVEXES */}
-      <div className="flex items-center gap-3 p-1.5 rounded-2xl convex-btn w-fit max-w-full overflow-x-auto">
+      <div className="flex items-center gap-3 p-1.5 rounded-[4px] convex-btn w-fit max-w-full overflow-x-auto">
         <button
           onClick={() => setActiveTab("rsvps")}
-          className={`px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider font-semibold transition-all cursor-pointer flex items-center gap-2 ${
+          className={`px-5 py-2.5 rounded-[2px] text-xs uppercase tracking-wider font-semibold transition-all cursor-pointer flex items-center gap-2 ${
             activeTab === "rsvps"
               ? "convex-dark-btn text-white"
               : "text-[#5C626C] hover:text-[#121316]"
@@ -304,7 +304,7 @@ export function AdminDashboardClient({
 
         <button
           onClick={() => setActiveTab("photos")}
-          className={`px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider font-semibold transition-all cursor-pointer flex items-center gap-2 ${
+          className={`px-5 py-2.5 rounded-[2px] text-xs uppercase tracking-wider font-semibold transition-all cursor-pointer flex items-center gap-2 ${
             activeTab === "photos"
               ? "convex-dark-btn text-white"
               : "text-[#5C626C] hover:text-[#121316]"
@@ -316,7 +316,7 @@ export function AdminDashboardClient({
 
         <button
           onClick={() => setActiveTab("settings")}
-          className={`px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider font-semibold transition-all cursor-pointer flex items-center gap-2 ${
+          className={`px-5 py-2.5 rounded-[2px] text-xs uppercase tracking-wider font-semibold transition-all cursor-pointer flex items-center gap-2 ${
             activeTab === "settings"
               ? "convex-dark-btn text-white"
               : "text-[#5C626C] hover:text-[#121316]"
@@ -331,7 +331,7 @@ export function AdminDashboardClient({
           ONGLET 1 : RÉPONSES DES INVITÉS & FILTRES INTELLIGENTS
          ======================================================== */}
       {activeTab === "rsvps" && (
-        <section className="emboss-card rounded-3xl p-6 sm:p-8 border border-white space-y-6">
+        <section className="emboss-card rounded-[4px] p-6 sm:p-8 border border-white space-y-6">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-black/[0.06] pb-5">
             <div>
               <h2 className="font-serif text-2xl text-[#121316]">
@@ -351,14 +351,14 @@ export function AdminDashboardClient({
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Rechercher un invité..."
-                  className="deboss-input w-full pl-10 pr-4 py-2.5 rounded-xl text-xs font-sans text-[#121316]"
+                  className="deboss-input w-full pl-10 pr-4 py-2.5 rounded-[2px] text-xs font-sans text-[#121316]"
                 />
               </div>
 
-              <div className="flex items-center gap-1.5 p-1 rounded-xl deboss-input">
+              <div className="flex items-center gap-1.5 p-1 rounded-[2px] deboss-input">
                 <button
                   onClick={() => setStatusFilter("ALL")}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-[2px] text-xs font-semibold cursor-pointer ${
                     statusFilter === "ALL"
                       ? "bg-[#121316] text-white"
                       : "text-[#5C626C]"
@@ -368,7 +368,7 @@ export function AdminDashboardClient({
                 </button>
                 <button
                   onClick={() => setStatusFilter("YES")}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-[2px] text-xs font-semibold cursor-pointer ${
                     statusFilter === "YES"
                       ? "bg-emerald-700 text-white"
                       : "text-[#5C626C]"
@@ -378,7 +378,7 @@ export function AdminDashboardClient({
                 </button>
                 <button
                   onClick={() => setStatusFilter("NO")}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-[2px] text-xs font-semibold cursor-pointer ${
                     statusFilter === "NO"
                       ? "bg-neutral-600 text-white"
                       : "text-[#5C626C]"
@@ -456,7 +456,7 @@ export function AdminDashboardClient({
                           ? rsvp.events.map((e) => (
                               <span
                                 key={e}
-                                className="inline-block mr-1.5 mb-1 px-2 py-0.5 rounded-md bg-white border border-black/10 text-[11px]"
+                                className="inline-block mr-1.5 mb-1 px-2 py-0.5 rounded-[4px] bg-white border border-black/10 text-[11px]"
                               >
                                 {e === "ceremony"
                                   ? "Cérémonie"
@@ -471,7 +471,7 @@ export function AdminDashboardClient({
                       </td>
                       <td className="py-4 text-xs">
                         {rsvp.dietaryRestrictions ? (
-                          <span className="text-amber-800 font-medium bg-amber-50 px-2 py-1 rounded-md border border-amber-200 inline-block">
+                          <span className="text-amber-800 font-medium bg-amber-50 px-2 py-1 rounded-[4px] border border-amber-200 inline-block">
                             {rsvp.dietaryRestrictions}
                           </span>
                         ) : (
@@ -506,7 +506,7 @@ export function AdminDashboardClient({
       {activeTab === "photos" && (
         <section className="space-y-6">
           {/* Formulaire d'upload */}
-          <div className="emboss-card rounded-3xl p-6 sm:p-8 border border-white space-y-6">
+          <div className="emboss-card rounded-[4px] p-6 sm:p-8 border border-white space-y-6">
             <div className="flex items-center justify-between border-b border-black/[0.06] pb-4">
               <div>
                 <h2 className="font-serif text-2xl text-[#121316] flex items-center gap-2.5">
@@ -523,7 +523,7 @@ export function AdminDashboardClient({
           </div>
 
           {/* Galerie des clichés enregistrés */}
-          <div className="emboss-card rounded-3xl p-6 sm:p-8 border border-white space-y-6">
+          <div className="emboss-card rounded-[4px] p-6 sm:p-8 border border-white space-y-6">
             <div className="flex items-center justify-between border-b border-black/[0.06] pb-4">
               <h3 className="font-serif text-2xl text-[#121316]">
                 Photothèque Active ({mediaList.length})
@@ -545,7 +545,7 @@ export function AdminDashboardClient({
                 {mediaList.map((m) => (
                   <div
                     key={m.id}
-                    className="relative group rounded-2xl overflow-hidden aspect-[4/5] border border-black/10 bg-neutral-100 shadow-sm"
+                    className="relative group rounded-[4px] overflow-hidden aspect-[4/5] border border-black/10 bg-neutral-100 shadow-sm"
                   >
                     <Image
                       src={m.url}
@@ -598,7 +598,7 @@ export function AdminDashboardClient({
           ONGLET 3 : PARAMÈTRES DU MARIAGE & DRESS CODE
          ======================================================== */}
       {activeTab === "settings" && (
-        <section className="emboss-card rounded-3xl p-6 sm:p-8 border border-white space-y-6">
+        <section className="emboss-card rounded-[4px] p-6 sm:p-8 border border-white space-y-6">
           <div className="border-b border-black/[0.06] pb-4">
             <h2 className="font-serif text-2xl text-[#121316] flex items-center gap-2.5">
               <Settings className="w-5 h-5 text-[#121316]" />

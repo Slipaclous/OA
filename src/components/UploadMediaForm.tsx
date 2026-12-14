@@ -18,7 +18,7 @@ export function UploadMediaForm() {
     <form action={formAction} className="space-y-5">
       {state?.message && (
         <div
-          className={`p-4 rounded-xl text-xs flex items-center gap-2 ${
+          className={`p-4 rounded-[2px] text-xs flex items-center gap-2 ${
             state.success
               ? "bg-emerald-50 text-emerald-800 border border-emerald-200"
               : "bg-red-50 text-red-800 border border-red-200"
@@ -49,7 +49,7 @@ export function UploadMediaForm() {
                 setSelectedFileName(e.target.files[0].name);
               }
             }}
-            className="deboss-input w-full p-3 rounded-xl text-xs font-sans text-[#121316] file:mr-3 file:py-1 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-[#121316] file:text-white hover:file:bg-[#2C2E35]"
+            className="deboss-input w-full p-3 rounded-[2px] text-xs font-sans text-[#121316] file:mr-3 file:py-1 file:px-3 file:rounded-[2px] file:border-0 file:text-xs file:font-semibold file:bg-[#121316] file:text-white hover:file:bg-[#2C2E35]"
           />
         </div>
 
@@ -61,7 +61,7 @@ export function UploadMediaForm() {
           <select
             name="chapter"
             defaultValue=""
-            className="deboss-input w-full p-3.5 rounded-xl text-xs font-sans text-[#121316] cursor-pointer"
+            className="deboss-input w-full p-3.5 rounded-[2px] text-xs font-sans text-[#121316] cursor-pointer"
           >
             <option value="">Galerie Complète (Plein Écran)</option>
             <option value="1">Chapitre 01 • L&apos;Invitation (Volet)</option>
@@ -81,7 +81,7 @@ export function UploadMediaForm() {
             type="text"
             name="caption"
             placeholder="Ex: Séance au soleil couchant..."
-            className="deboss-input w-full p-3.5 rounded-xl text-xs font-sans text-[#121316]"
+            className="deboss-input w-full p-3.5 rounded-[2px] text-xs font-sans text-[#121316]"
           />
         </div>
       </div>
@@ -94,7 +94,7 @@ export function UploadMediaForm() {
         <button
           type="submit"
           disabled={isPending}
-          className="px-7 py-3.5 rounded-xl bg-[#121316] text-white text-xs uppercase tracking-wider font-semibold hover:bg-[#2C2E35] transition-all cursor-pointer disabled:opacity-50 flex items-center justify-center gap-2 shrink-0"
+          className="px-7 py-3.5 rounded-[2px] bg-[#121316] text-white text-xs uppercase tracking-wider font-semibold hover:bg-[#2C2E35] transition-all cursor-pointer disabled:opacity-50 flex items-center justify-center gap-2 shrink-0"
         >
           {isPending ? (
             <>

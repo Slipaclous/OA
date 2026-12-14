@@ -75,7 +75,7 @@ export function Countdown({ targetDate }: CountdownProps) {
       </div>
 
       {/* Cadre neumorphisme contemporain net & blanc pur */}
-      <div className="emboss-card rounded-2xl p-8 md:p-12 border border-white">
+      <div className="emboss-card rounded-[4px] p-8 md:p-12 border border-white">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 divide-y md:divide-y-0 md:divide-x divide-black/[0.06]">
           {units.map((unit, idx) => (
             <div

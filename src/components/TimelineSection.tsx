@@ -58,11 +58,11 @@ export function TimelineSection() {
         {steps.map((step, idx) => (
           <div
             key={step.title}
-            className="emboss-card rounded-2xl p-6 md:p-7 border border-white flex flex-col md:flex-row md:items-center justify-between gap-6"
+            className="emboss-card rounded-[4px] p-6 md:p-7 border border-white flex flex-col md:flex-row md:items-center justify-between gap-6"
           >
             <div className="flex items-start md:items-center gap-6">
               {/* Horloge / Heure neumorphique moderne */}
-              <div className="deboss-input rounded-xl px-5 py-3 text-center min-w-[95px]">
+              <div className="deboss-input rounded-[2px] px-5 py-3 text-center min-w-[95px]">
                 <span className="font-serif text-2xl md:text-3xl text-[#121316] font-medium">
                   {step.time}
                 </span>
@@ -104,7 +104,7 @@ export function TimelineSection() {
           href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mariage+Anthony+%26+Oph%C3%A9lie&dates=20270619T123000Z/20270620T040000Z&details=Mariage+Anthony+et+Oph%C3%A9lie+au+Domaine+des+Vignes+Blanches&location=Domaine+des+Vignes+Blanches,+Provence"
           target="_blank"
           rel="noopener noreferrer"
-          className="px-6 py-3.5 rounded-xl deboss-input text-[#121316] hover:bg-white transition-all flex items-center gap-2"
+          className="px-6 py-3.5 rounded-[2px] deboss-input text-[#121316] hover:bg-white transition-all flex items-center gap-2"
         >
           <Calendar className="w-4 h-4 text-[#5C626C]" />
           Ajouter à Google Calendar
@@ -113,7 +113,7 @@ export function TimelineSection() {
           href="https://maps.google.com/?q=Domaine+des+Vignes+Blanches+Provence"
           target="_blank"
           rel="noopener noreferrer"
-          className="px-6 py-3.5 rounded-xl deboss-input text-[#121316] hover:bg-white transition-all flex items-center gap-2"
+          className="px-6 py-3.5 rounded-[2px] deboss-input text-[#121316] hover:bg-white transition-all flex items-center gap-2"
         >
           <MapPin className="w-4 h-4 text-[#5C626C]" />
           Itinéraire

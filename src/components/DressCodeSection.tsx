@@ -42,7 +42,7 @@ export function DressCodeSection({
       </div>
 
       {/* Nuancier dynamique */}
-      <div className={`rounded-2xl p-5 border space-y-3.5 ${
+      <div className={`rounded-[4px] p-5 border space-y-3.5 ${
         isDark
           ? "bg-white/10 border-white/15 text-white"
           : "emboss-card border-white text-[#121316]"
@@ -54,13 +54,13 @@ export function DressCodeSection({
           {parsedColors.map((color) => (
             <div key={color.name} className="flex flex-col items-center gap-1.5">
               <div
-                className={`w-10 h-10 rounded-full shadow-inner transition-transform hover:scale-105 ${
+                className={`w-10 h-10 rounded-full transition-transform hover:scale-105 ${
                   color.border ? "border border-neutral-300" : ""
                 }`}
                 style={{ backgroundColor: color.hex }}
                 title={color.name}
               />
-              <span className="text-[9px] uppercase tracking-wider text-[#949BA5] font-sans font-medium text-center max-w-[65px]">
+              <span className="text-xs text-[#949BA5] font-sans font-medium text-center max-w-[65px]">
                 {color.name}
               </span>
             </div>

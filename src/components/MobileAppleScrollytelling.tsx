@@ -130,13 +130,10 @@ export function MobileAppleScrollytelling({
       <section ref={sec0} data-index="0" className="relative z-10 w-full">
         {/* Vue 1 : Photo seule avec légende */}
         <div className="h-[100dvh] w-full flex flex-col justify-end p-6 pb-16 text-white pointer-events-none">
-          <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-            Lookbook
-          </span>
           <p className="font-serif italic text-xl text-white/95 max-w-xs">
             {chapters[0].imageCaption}
           </p>
-          <div className="flex items-center gap-2 text-white/70 text-xs tracking-widest uppercase font-sans mt-4 animate-bounce">
+          <div className="flex items-center gap-2 text-white/70 text-xs font-sans mt-4 animate-bounce">
             <span>Défiler vers le bas</span>
             <ChevronDown className="w-4 h-4" />
           </div>
@@ -146,11 +143,6 @@ export function MobileAppleScrollytelling({
         <div className="px-4 pt-10 pb-32">
           <div className="space-y-6 text-white max-w-md mx-auto w-full">
             <div className="space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="text-xs uppercase tracking-[0.25em] text-white/70 font-sans font-semibold">
-                  {config?.invitationSubtitle || "Invitation Officielle"}
-                </span>
-              </div>
 
               <h1 className="font-serif text-5xl tracking-tight leading-[0.98] font-light">
                 {config?.brideName || "Ophélie"} <br />
@@ -163,8 +155,8 @@ export function MobileAppleScrollytelling({
               </p>
             </div>
 
-            <div className="p-5 rounded-2xl bg-black/55 backdrop-blur-xl border border-white/20">
-              <span className="text-[10px] uppercase tracking-[0.25em] text-white/70 font-semibold block">
+            <div className="p-5 rounded-[4px] bg-black/55 backdrop-blur-xl border border-white/20">
+              <span className="text-xs text-white/70 font-semibold block">
                 Date & Lieu
               </span>
               <p className="font-serif text-2xl mt-0.5">
@@ -190,13 +182,10 @@ export function MobileAppleScrollytelling({
       <section ref={sec1} data-index="1" className="relative z-10 w-full">
         {/* Vue 1 : Photo seule avec légende */}
         <div className="h-[100dvh] w-full flex flex-col justify-end p-6 pb-16 text-white pointer-events-none">
-          <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-            Lookbook
-          </span>
           <p className="font-serif italic text-xl text-white/95 max-w-xs">
             {chapters[1].imageCaption}
           </p>
-          <div className="flex items-center gap-2 text-white/70 text-xs tracking-widest uppercase font-sans mt-4 animate-bounce">
+          <div className="flex items-center gap-2 text-white/70 text-xs font-sans mt-4 animate-bounce">
             <span>Décompte</span>
             <ChevronDown className="w-4 h-4" />
           </div>
@@ -206,11 +195,6 @@ export function MobileAppleScrollytelling({
         <div className="px-4 pt-10 pb-32">
           <div className="space-y-6 text-white max-w-md mx-auto w-full">
             <div className="space-y-2">
-              <div className="flex items-center gap-3">
-                <span className="text-xs uppercase tracking-[0.25em] text-white/75 font-semibold font-sans">
-                  L&apos;Horizon
-                </span>
-              </div>
 
               <h2 className="font-serif text-4xl font-normal tracking-tight">
                 {config?.countdownTitle || "Le Décompte"}
@@ -221,7 +205,7 @@ export function MobileAppleScrollytelling({
               </p>
             </div>
 
-            <div className="grid grid-cols-4 gap-2.5 p-4 rounded-2xl bg-black/55 backdrop-blur-xl border border-white/20">
+            <div className="grid grid-cols-4 gap-2.5 p-4 rounded-[4px] bg-black/55 backdrop-blur-xl border border-white/20">
               {[
                 { label: "Jours", value: timeLeft.days },
                 { label: "Heures", value: timeLeft.hours },
@@ -230,12 +214,12 @@ export function MobileAppleScrollytelling({
               ].map((unit) => (
                 <div
                   key={unit.label}
-                  className="flex flex-col items-center justify-center p-2 rounded-xl bg-white/10"
+                  className="flex flex-col items-center justify-center p-2 rounded-[2px] bg-white/10"
                 >
                   <span className="font-serif text-2xl font-light">
                     {String(unit.value).padStart(2, "0")}
                   </span>
-                  <span className="text-[9px] tracking-[0.2em] uppercase text-white/70 font-sans mt-0.5">
+                  <span className="text-xs text-white/70 font-sans mt-0.5">
                     {unit.label}
                   </span>
                 </div>
@@ -251,13 +235,10 @@ export function MobileAppleScrollytelling({
       <section ref={sec2} data-index="2" className="relative z-10 w-full">
         {/* Vue 1 : Photo seule avec légende */}
         <div className="h-[100dvh] w-full flex flex-col justify-end p-6 pb-16 text-white pointer-events-none">
-          <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-            Lookbook
-          </span>
           <p className="font-serif italic text-xl text-white/95 max-w-xs">
             {chapters[2].imageCaption}
           </p>
-          <div className="flex items-center gap-2 text-white/70 text-xs tracking-widest uppercase font-sans mt-4 animate-bounce">
+          <div className="flex items-center gap-2 text-white/70 text-xs font-sans mt-4 animate-bounce">
             <span>Programme & Déroulé</span>
             <ChevronDown className="w-4 h-4" />
           </div>
@@ -267,11 +248,6 @@ export function MobileAppleScrollytelling({
         <div className="px-4 pt-10 pb-36">
           <div className="space-y-5 text-white max-w-md mx-auto w-full">
             <div className="space-y-1">
-              <div className="flex items-center gap-3">
-                <span className="text-xs uppercase tracking-[0.25em] text-white/75 font-semibold font-sans">
-                  Déroulé
-                </span>
-              </div>
 
               <h2 className="font-serif text-3xl font-normal tracking-tight">
                 {config?.programmeTitle || "Le Programme"}
@@ -285,9 +261,9 @@ export function MobileAppleScrollytelling({
               {dynamicSteps.map((step, idx) => (
                 <div
                   key={`${step.title}-${idx}`}
-                  className="p-3.5 rounded-2xl bg-black/55 backdrop-blur-xl border border-white/20 flex items-start gap-3"
+                  className="p-3.5 rounded-[4px] bg-black/55 backdrop-blur-xl border border-white/20 flex items-start gap-3"
                 >
-                  <div className="rounded-xl px-2.5 py-1 text-center shrink-0 bg-white/20 border border-white/20">
+                  <div className="rounded-[2px] px-2.5 py-1 text-center shrink-0 bg-white/20 border border-white/20">
                     <span className="font-serif text-base font-medium">
                       {step.time}
                     </span>
@@ -297,7 +273,7 @@ export function MobileAppleScrollytelling({
                       <h3 className="font-serif text-sm font-medium">
                         {step.title}
                       </h3>
-                      <span className="text-[10px] uppercase tracking-wider text-white/60 font-sans shrink-0">
+                      <span className="text-xs text-white/60 font-sans shrink-0">
                         0{idx + 1}
                       </span>
                     </div>
@@ -315,12 +291,12 @@ export function MobileAppleScrollytelling({
               ))}
             </div>
 
-            <div className="flex gap-2 text-xs uppercase tracking-wider font-sans font-semibold">
+            <div className="flex gap-2 text-xs font-sans font-semibold">
               <a
                 href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mariage+Anthony+%26+Oph%C3%A9lie&dates=20270619T123000Z/20270620T040000Z&details=Mariage+au+Domaine+des+Vignes+Blanches&location=Domaine+des+Vignes+Blanches,+Provence"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 py-2.5 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center gap-1.5 text-[11px]"
+                className="flex-1 py-2.5 rounded-[2px] bg-white/10 border border-white/20 flex items-center justify-center gap-1.5 text-[11px]"
               >
                 <Calendar className="w-3.5 h-3.5 text-white/70" />
                 Calendar
@@ -329,14 +305,14 @@ export function MobileAppleScrollytelling({
                 href="https://maps.google.com/?q=Domaine+des+Vignes+Blanches+Provence"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 py-2.5 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center gap-1.5 text-[11px]"
+                className="flex-1 py-2.5 rounded-[2px] bg-white/10 border border-white/20 flex items-center justify-center gap-1.5 text-[11px]"
               >
                 <MapPin className="w-3.5 h-3.5 text-white/70" />
                 Localiser
               </a>
             </div>
 
-            <div className="p-4 rounded-2xl bg-black/55 backdrop-blur-xl border border-white/20">
+            <div className="p-4 rounded-[4px] bg-black/55 backdrop-blur-xl border border-white/20">
               <DressCodeSection
                 title={config?.dressCodeTitle}
                 desc={config?.dressCodeDesc}
@@ -355,13 +331,10 @@ export function MobileAppleScrollytelling({
       <section ref={sec3} data-index="3" className="relative z-10 w-full">
         {/* Vue 1 : Photo seule avec légende */}
         <div className="h-[100dvh] w-full flex flex-col justify-end p-6 pb-16 text-white pointer-events-none">
-          <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-            Lookbook
-          </span>
           <p className="font-serif italic text-xl text-white/95 max-w-xs">
             {chapters[3].imageCaption}
           </p>
-          <div className="flex items-center gap-2 text-white/70 text-xs tracking-widest uppercase font-sans mt-4 animate-bounce">
+          <div className="flex items-center gap-2 text-white/70 text-xs font-sans mt-4 animate-bounce">
             <span>Cadeaux & Attentions</span>
             <ChevronDown className="w-4 h-4" />
           </div>
@@ -371,11 +344,6 @@ export function MobileAppleScrollytelling({
         <div className="px-4 pt-10 pb-32">
           <div className="space-y-5 text-white max-w-md mx-auto w-full">
             <div className="space-y-1">
-              <div className="flex items-center gap-3">
-                <span className="text-xs uppercase tracking-[0.25em] text-white/75 font-semibold font-sans">
-                  Attentions
-                </span>
-              </div>
 
               <h2 className="font-serif text-3xl font-normal tracking-tight">
                 {config?.giftsTitle || "Cadeaux & Attentions"}
@@ -385,9 +353,9 @@ export function MobileAppleScrollytelling({
               </p>
             </div>
 
-            <div className="p-5 rounded-2xl bg-black/55 backdrop-blur-xl border border-white/20 space-y-4">
+            <div className="p-5 rounded-[4px] bg-black/55 backdrop-blur-xl border border-white/20 space-y-4">
               <div className="flex items-start gap-3.5">
-                <div className="w-10 h-10 rounded-xl bg-white/20 border border-white/20 flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-[2px] bg-white/20 border border-white/20 flex items-center justify-center shrink-0">
                   <Gift className="w-5 h-5 text-white" />
                 </div>
                 <div className="space-y-1">
@@ -410,7 +378,7 @@ export function MobileAppleScrollytelling({
                   href={config.giftsListUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-3 rounded-xl bg-white text-[#121316] text-xs uppercase tracking-wider font-semibold flex items-center justify-center gap-2"
+                  className="w-full py-3 rounded-[2px] bg-white text-[#121316] text-xs uppercase tracking-wider font-semibold flex items-center justify-center gap-2"
                 >
                   {config?.giftsListLabel || "Consulter notre liste de mariage"}
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -419,10 +387,10 @@ export function MobileAppleScrollytelling({
 
               {config?.giftsBankIban && (
                 <div className="pt-2 text-xs text-white/80 font-sans space-y-1 border-t border-white/15">
-                  <span className="text-[10px] uppercase tracking-wider font-semibold block text-white/60">
+                  <span className="text-xs font-semibold block text-white/60">
                     Participation par virement (IBAN) :
                   </span>
-                  <span className="font-mono text-white text-[11px] block select-all p-2 rounded-xl bg-white/10 border border-white/15">
+                  <span className="font-mono text-white text-[11px] block select-all p-2 rounded-[2px] bg-white/10 border border-white/15">
                     {config.giftsBankIban}
                   </span>
                 </div>
@@ -438,13 +406,10 @@ export function MobileAppleScrollytelling({
       <section ref={sec4} data-index="4" className="relative z-10 w-full">
         {/* Vue 1 : Photo seule avec légende */}
         <div className="h-[100dvh] w-full flex flex-col justify-end p-6 pb-16 text-white pointer-events-none">
-          <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-            Lookbook
-          </span>
           <p className="font-serif italic text-xl text-white/95 max-w-xs">
             {chapters[4]?.imageCaption || "Nous avons hâte de vous retrouver."}
           </p>
-          <div className="flex items-center gap-2 text-white/70 text-xs tracking-widest uppercase font-sans mt-4 animate-bounce">
+          <div className="flex items-center gap-2 text-white/70 text-xs font-sans mt-4 animate-bounce">
             <span>Répondre & Confirmer</span>
             <ChevronDown className="w-4 h-4" />
           </div>
@@ -454,11 +419,6 @@ export function MobileAppleScrollytelling({
         <div className="px-4 pt-10 pb-40">
           <div className="space-y-4 text-white max-w-md mx-auto w-full">
             <div className="space-y-1">
-              <div className="flex items-center gap-3">
-                <span className="text-xs uppercase tracking-[0.25em] text-white/75 font-semibold font-sans">
-                  Confirmation
-                </span>
-              </div>
 
               <h2 className="font-serif text-3xl font-normal tracking-tight">
                 {config?.rsvpTitle || "Confirmer Votre Présence"}
@@ -470,7 +430,7 @@ export function MobileAppleScrollytelling({
             </div>
 
             {rsvpState?.success ? (
-              <div className="p-8 text-center rounded-2xl bg-black/55 backdrop-blur-xl border border-white/20">
+              <div className="p-8 text-center rounded-[4px] bg-black/55 backdrop-blur-xl border border-white/20">
                 <div className="w-12 h-12 mx-auto rounded-full bg-white text-[#121316] flex items-center justify-center mb-4">
                   <Heart className="w-5 h-5 stroke-[1.5]" />
                 </div>
@@ -482,23 +442,23 @@ export function MobileAppleScrollytelling({
                 </p>
               </div>
             ) : (
-              <form action={formAction} className="space-y-3.5 p-4 rounded-2xl bg-black/55 backdrop-blur-xl border border-white/20">
+              <form action={formAction} className="space-y-3.5 p-4 rounded-[4px] bg-black/55 backdrop-blur-xl border border-white/20">
                 {rsvpState?.message && !rsvpState.success && (
-                  <div className="p-3 rounded-xl bg-red-500/20 text-red-200 text-xs text-center border border-red-500/30">
+                  <div className="p-3 rounded-[2px] bg-red-500/20 text-red-200 text-xs text-center border border-red-500/30">
                     {rsvpState.message}
                   </div>
                 )}
 
                 {/* Présence */}
                 <div className="space-y-1.5">
-                  <label className="text-[11px] font-semibold tracking-wider uppercase text-white/75">
+                  <label className="text-xs font-semibold text-white/75">
                     Serez-vous présents ?
                   </label>
                   <div className="grid grid-cols-2 gap-2.5">
                     <button
                       type="button"
                       onClick={() => setAttendance("YES")}
-                      className={`py-2.5 px-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer ${
+                      className={`py-2.5 px-3 rounded-[2px] text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer ${
                         attendance === "YES"
                           ? "bg-white text-[#121316]"
                           : "bg-white/10 text-white border border-white/15"
@@ -510,7 +470,7 @@ export function MobileAppleScrollytelling({
                     <button
                       type="button"
                       onClick={() => setAttendance("NO")}
-                      className={`py-2.5 px-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer ${
+                      className={`py-2.5 px-3 rounded-[2px] text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer ${
                         attendance === "NO"
                           ? "bg-white text-[#121316]"
                           : "bg-white/10 text-white border border-white/15"
@@ -525,7 +485,7 @@ export function MobileAppleScrollytelling({
 
                 {/* Convives */}
                 <div className="space-y-1">
-                  <label htmlFor="scrolly-fullName" className="text-[11px] font-semibold tracking-wider uppercase text-white/75">
+                  <label htmlFor="scrolly-fullName" className="text-xs font-semibold text-white/75">
                     Nom et Prénom *
                   </label>
                   <input
@@ -534,12 +494,12 @@ export function MobileAppleScrollytelling({
                     type="text"
                     required
                     placeholder="Ex: Camille Dupont"
-                    className="w-full px-4 py-2.5 rounded-xl text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white"
+                    className="w-full px-4 py-2.5 rounded-[2px] text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white"
                   />
                 </div>
 
                 <div className="space-y-1">
-                  <label htmlFor="scrolly-email" className="text-[11px] font-semibold tracking-wider uppercase text-white/75">
+                  <label htmlFor="scrolly-email" className="text-xs font-semibold text-white/75">
                     Adresse e-mail (optionnel)
                   </label>
                   <input
@@ -547,14 +507,14 @@ export function MobileAppleScrollytelling({
                     name="email"
                     type="email"
                     placeholder="camille@exemple.com"
-                    className="w-full px-4 py-2.5 rounded-xl text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white"
+                    className="w-full px-4 py-2.5 rounded-[2px] text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white"
                   />
                 </div>
 
                 {attendance === "YES" && (
                   <>
                     <div className="space-y-1">
-                      <label className="text-[11px] font-semibold tracking-wider uppercase text-white/75">
+                      <label className="text-xs font-semibold text-white/75">
                         Nombre d&apos;invités
                       </label>
                       <div className="flex items-center gap-2">
@@ -563,7 +523,7 @@ export function MobileAppleScrollytelling({
                             key={count}
                             type="button"
                             onClick={() => setGuestsCount(count)}
-                            className={`flex-1 py-2 rounded-xl text-xs font-semibold ${
+                            className={`flex-1 py-2 rounded-[2px] text-xs font-semibold ${
                               guestsCount === count
                                 ? "bg-white text-[#121316]"
                                 : "bg-white/10 text-white border border-white/15"
@@ -578,20 +538,20 @@ export function MobileAppleScrollytelling({
 
                     {/* Champs par invité supplémentaire */}
                     {Array.from({ length: guestsCount - 1 }, (_, i) => (
-                      <div key={i} className="space-y-2 p-3 rounded-xl border border-white/15">
-                        <p className="text-[11px] font-semibold tracking-wider uppercase text-white/75">Invité {i + 2}</p>
+                      <div key={i} className="space-y-2 p-3 rounded-[2px] border border-white/15">
+                        <p className="text-xs font-semibold text-white/75">Invité {i + 2}</p>
                         <input
                           name="guestName"
                           type="text"
                           required
                           placeholder="Nom & prénom"
-                          className="w-full px-4 py-2.5 rounded-xl text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white"
+                          className="w-full px-4 py-2.5 rounded-[2px] text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white"
                         />
                         <input
                           name="guestDiet"
                           type="text"
                           placeholder="Régime ou allergies (optionnel)"
-                          className="w-full px-4 py-2.5 rounded-xl text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white"
+                          className="w-full px-4 py-2.5 rounded-[2px] text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white"
                         />
                       </div>
                     ))}
@@ -600,7 +560,7 @@ export function MobileAppleScrollytelling({
                 )}
 
                 <div className="space-y-1">
-                  <label htmlFor="scrolly-loveNote" className="text-[11px] font-semibold tracking-wider uppercase text-white/75">
+                  <label htmlFor="scrolly-loveNote" className="text-xs font-semibold text-white/75">
                     Un mot pour Anthony & Ophélie
                   </label>
                   <textarea
@@ -608,14 +568,14 @@ export function MobileAppleScrollytelling({
                     name="loveNote"
                     rows={2}
                     placeholder="Laissez votre message..."
-                    className="w-full px-4 py-2.5 rounded-xl text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white resize-none"
+                    className="w-full px-4 py-2.5 rounded-[2px] text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white resize-none"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={isPending}
-                  className="w-full py-3.5 rounded-xl bg-white text-[#121316] font-semibold text-xs uppercase tracking-wider cursor-pointer flex items-center justify-center gap-2 disabled:opacity-50 mt-2"
+                  className="w-full py-3.5 rounded-[2px] bg-white text-[#121316] font-semibold text-xs uppercase tracking-wider cursor-pointer flex items-center justify-center gap-2 disabled:opacity-50 mt-2"
                 >
                   {isPending ? (
                     <>

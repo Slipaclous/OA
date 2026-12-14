@@ -53,8 +53,8 @@ export function LookbookGallery() {
       <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start">
         {/* Photo principale */}
         <div className="md:col-span-7 space-y-4">
-          <div className="emboss-card rounded-2xl p-3 md:p-4 border border-white">
-            <div className="relative aspect-[3/4] w-full rounded-xl overflow-hidden photo-contemporary">
+          <div className="emboss-card rounded-[4px] p-3 md:p-4 border border-white">
+            <div className="relative aspect-[3/4] w-full rounded-[2px] overflow-hidden photo-contemporary">
               <Image
                 src={defaultPhotos[0].src}
                 alt={defaultPhotos[0].alt}
@@ -78,8 +78,8 @@ export function LookbookGallery() {
         <div className="md:col-span-5 space-y-10 md:pt-12">
           {/* Photo secondaire */}
           <div className="space-y-4">
-            <div className="emboss-card rounded-2xl p-3 border border-white">
-              <div className="relative aspect-[4/3] w-full rounded-xl overflow-hidden photo-contemporary">
+            <div className="emboss-card rounded-[4px] p-3 border border-white">
+              <div className="relative aspect-[4/3] w-full rounded-[2px] overflow-hidden photo-contemporary">
                 <Image
                   src={defaultPhotos[1].src}
                   alt={defaultPhotos[1].alt}
@@ -100,7 +100,7 @@ export function LookbookGallery() {
           </div>
 
           {/* Carte textuelle contemporaine */}
-          <div className="emboss-card rounded-2xl p-8 border border-white text-center space-y-3">
+          <div className="emboss-card rounded-[4px] p-8 border border-white text-center space-y-3">
             <span className="text-2xl text-[#121316] font-serif">“</span>
             <p className="font-serif italic text-xl md:text-2xl text-[#121316] leading-snug font-normal">
               Le bonheur ne vaut que s&apos;il est partagé.

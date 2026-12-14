@@ -280,7 +280,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
           <span className="font-serif text-lg sm:text-xl font-medium tracking-tight text-white lg:text-[#121316]">
             {config?.brideName || "Ophélie"} <span className="font-serif italic text-white/70 lg:text-[#5C626C]">&</span> {config?.groomName || "Anthony"}
           </span>
-          <span className="hidden sm:inline-block text-[10px] uppercase tracking-[0.25em] text-white/60 lg:text-[#949BA5] font-sans">
+          <span className="hidden sm:inline-block text-xs text-white/60 lg:text-[#949BA5] font-sans">
             19.06.2027
           </span>
         </div>
@@ -291,7 +291,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
             <button
               key={ch.id}
               onClick={() => scrollToChapter(ch.id, idx)}
-              className={`px-3 py-1.5 rounded-lg text-xs font-sans font-semibold tracking-wider transition-all duration-200 cursor-pointer ${
+              className={`px-3 py-1.5 rounded-[2px] text-xs font-sans font-semibold tracking-wider transition-all duration-200 cursor-pointer ${
                 activeChapter === idx
                   ? "bg-[#121316] text-[#FFFFFF]"
                   : "text-[#5C626C] hover:text-[#121316] hover:bg-black/[0.03]"
@@ -303,7 +303,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
           <button
             onClick={() => openFullscreen(0)}
-            className="px-3 py-1.5 rounded-lg border border-black/10 text-[#121316] text-xs font-sans font-semibold hover:bg-white transition-all flex items-center gap-1.5 cursor-pointer ml-1"
+            className="px-3 py-1.5 rounded-[2px] border border-black/10 text-[#121316] text-xs font-sans font-semibold hover:bg-white transition-all flex items-center gap-1.5 cursor-pointer ml-1"
           >
             <Maximize2 className="w-3.5 h-3.5" />
             <span>Galerie</span>
@@ -312,7 +312,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
           <Link
             href="/admin"
             title="Espace Privé"
-            className="p-2 ml-1 rounded-lg text-[#949BA5] hover:text-[#121316] hover:bg-black/[0.03] transition-colors"
+            className="p-2 ml-1 rounded-[2px] text-[#949BA5] hover:text-[#121316] hover:bg-black/[0.03] transition-colors"
           >
             <Lock className="w-4 h-4" />
           </Link>
@@ -352,7 +352,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
             VOLET PHOTO FIXE (DESKTOP) : Reste collé à l'écran (sticky) à GAUCHE
            ======================================================== */}
         <div className="hidden lg:block lg:w-1/2 lg:h-screen lg:sticky lg:top-0 p-8 xl:p-12 self-start">
-          <div className="relative w-full h-full rounded-3xl overflow-hidden shadow-2xl border border-white bg-neutral-900 group">
+          <div className="relative w-full h-full rounded-[4px] overflow-hidden border border-white bg-neutral-900 group">
             {/* Ligne d'avancement verticale discrète */}
             <div className="absolute top-8 left-8 z-30 flex flex-col gap-2">
               {chapters.map((_, idx) => (
@@ -360,7 +360,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                   key={idx}
                   className={`w-1 transition-all duration-500 rounded-full ${
                     activeChapter === idx
-                      ? "h-8 bg-white shadow-sm"
+                      ? "h-8 bg-white"
                       : "h-2 bg-white/40"
                   }`}
                 />
@@ -398,9 +398,6 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                 {/* Légende du cliché actif */}
                 <div className="absolute bottom-8 left-8 right-8 flex items-end justify-between text-white z-20">
                   <div>
-                    <span className="text-[11px] font-sans font-semibold tracking-[0.3em] uppercase text-white/70 block mb-1">
-                      Cliché du Shooting
-                    </span>
                     <p className="font-serif italic text-xl text-white/95">
                       {ch.imageCaption}
                     </p>
@@ -445,15 +442,12 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
               {/* Légende et invitation au scroll */}
               <div className="absolute bottom-12 left-6 right-6 flex items-end justify-between text-white pointer-events-none">
                 <div>
-                  <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-                    Lookbook
-                  </span>
                   <p className="font-serif italic text-lg text-white/95">
                     {dynamicChapters[0].imageCaption}
                   </p>
                 </div>
                 <div className="flex flex-col items-center gap-1 text-white/80 animate-bounce">
-                  <span className="text-[10px] tracking-widest uppercase font-sans">Défiler</span>
+                  <span className="text-xs font-sans">Défiler</span>
                   <ChevronDown className="w-4 h-4" />
                 </div>
               </div>
@@ -461,13 +455,8 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
             {/* CONTENU QUI MONTE AU SCROLL : Carte élégante transparente sur mobile (zéro halo blanc), emboss-card sur desktop */}
             <div className="relative z-10 p-4 sm:p-8 lg:p-0">
-              <div className="rounded-3xl p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card lg:shadow-2xl space-y-6">
+              <div className="rounded-[4px] p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card space-y-6">
                 <div className="space-y-3">
-                  <div className="flex items-center gap-3">
-                    <span className="text-xs uppercase tracking-[0.25em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
-                      {config?.invitationSubtitle || "Invitation"}
-                    </span>
-                  </div>
 
                   <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl tracking-tight leading-[0.98] font-light">
                     {config?.brideName || "Ophélie"} <br />
@@ -480,9 +469,9 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                   </p>
                 </div>
 
-                <div className="p-5 sm:p-6 rounded-2xl bg-white/10 border border-white/20 lg:bg-white lg:deboss-input lg:border-black/[0.05] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="p-5 sm:p-6 rounded-[4px] bg-white/10 border border-white/20 lg:bg-white lg:deboss-input lg:border-black/[0.05] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div>
-                    <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-white/70 lg:text-[#5C626C] font-semibold block">
+                    <span className="text-xs text-white/70 lg:text-[#5C626C] font-semibold block">
                       Date & Lieu
                     </span>
                     <p className="font-serif text-xl sm:text-2xl mt-0.5">
@@ -523,15 +512,12 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
               <div className="absolute bottom-12 left-6 right-6 flex items-end justify-between text-white pointer-events-none">
                 <div>
-                  <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-                    Lookbook
-                  </span>
                   <p className="font-serif italic text-lg text-white/95">
                     {dynamicChapters[1].imageCaption}
                   </p>
                 </div>
                 <div className="flex flex-col items-center gap-1 text-white/80 animate-bounce">
-                  <span className="text-[10px] tracking-widest uppercase font-sans">Décompte</span>
+                  <span className="text-xs font-sans">Décompte</span>
                   <ChevronDown className="w-4 h-4" />
                 </div>
               </div>
@@ -539,13 +525,8 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
             {/* CONTENU QUI MONTE AU SCROLL : Sans halo blanc opaque sur mobile */}
             <div className="relative z-10 p-4 sm:p-8 lg:p-0">
-              <div className="rounded-3xl p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card lg:shadow-2xl space-y-6">
+              <div className="rounded-[4px] p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card space-y-6">
                 <div className="space-y-2">
-                  <div className="flex items-center gap-3">
-                    <span className="text-xs uppercase tracking-[0.25em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
-                      L&apos;Horizon
-                    </span>
-                  </div>
 
                   <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight">
                     {config?.countdownTitle || "Le Décompte"}
@@ -565,12 +546,12 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                   ].map((unit) => (
                     <div
                       key={unit.label}
-                      className="flex flex-col items-center justify-center p-3 sm:p-4 rounded-2xl bg-white/10 border border-white/15 lg:bg-transparent lg:border-0 lg:convex-pill"
+                      className="flex flex-col items-center justify-center p-3 sm:p-4 rounded-[4px] bg-white/10 border border-white/15 lg:bg-transparent lg:border-0 lg:convex-pill"
                     >
                       <span className="font-serif text-3xl sm:text-5xl font-light tracking-tight">
                         {String(unit.value).padStart(2, "0")}
                       </span>
-                      <span className="text-[10px] tracking-[0.25em] uppercase text-white/70 lg:text-[#5C626C] font-sans font-semibold mt-1">
+                      <span className="text-xs text-white/70 lg:text-[#5C626C] font-sans font-semibold mt-1">
                         {unit.label}
                       </span>
                     </div>
@@ -600,15 +581,12 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
               <div className="absolute bottom-12 left-6 right-6 flex items-end justify-between text-white pointer-events-none">
                 <div>
-                  <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-                    Lookbook
-                  </span>
                   <p className="font-serif italic text-lg text-white/95">
                     {dynamicChapters[2].imageCaption}
                   </p>
                 </div>
                 <div className="flex flex-col items-center gap-1 text-white/80 animate-bounce">
-                  <span className="text-[10px] tracking-widest uppercase font-sans">Programme</span>
+                  <span className="text-xs font-sans">Programme</span>
                   <ChevronDown className="w-4 h-4" />
                 </div>
               </div>
@@ -616,13 +594,8 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
             {/* CONTENU QUI MONTE AU SCROLL : Sans halo blanc opaque sur mobile */}
             <div className="relative z-10 p-4 sm:p-8 lg:p-0">
-              <div className="rounded-3xl p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card lg:shadow-2xl space-y-6">
+              <div className="rounded-[4px] p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card space-y-6">
                 <div className="space-y-2">
-                  <div className="flex items-center gap-3">
-                    <span className="text-xs uppercase tracking-[0.25em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
-                      Déroulé
-                    </span>
-                  </div>
 
                   <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight">
                     {config?.programmeTitle || "Le Programme de la Journée"}
@@ -648,9 +621,9 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                     return dynamicSteps.map((step, idx) => (
                       <div
                         key={`${step.title}-${idx}`}
-                        className="p-4 sm:p-5 rounded-2xl bg-white/10 border border-white/15 lg:bg-white lg:deboss-input lg:border-black/[0.05] flex items-start gap-3 sm:gap-5"
+                        className="p-4 sm:p-5 rounded-[4px] bg-white/10 border border-white/15 lg:bg-white lg:deboss-input lg:border-black/[0.05] flex items-start gap-3 sm:gap-5"
                       >
-                        <div className="rounded-xl px-3 py-1.5 text-center shrink-0 min-w-[65px] sm:min-w-[80px] bg-white/20 border border-white/20 lg:bg-white lg:shadow-sm lg:border-black/[0.04]">
+                        <div className="rounded-[2px] px-3 py-1.5 text-center shrink-0 min-w-[65px] sm:min-w-[80px] bg-white/20 border border-white/20 lg:bg-white lg:border-black/[0.04]">
                           <span className="font-serif text-lg sm:text-2xl font-medium">
                             {step.time}
                           </span>
@@ -660,7 +633,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                             <h3 className="font-serif text-base sm:text-xl">
                               {step.title}
                             </h3>
-                            <span className="text-[10px] uppercase tracking-wider text-white/60 lg:text-[#949BA5] font-sans shrink-0">
+                            <span className="text-xs text-white/60 lg:text-[#949BA5] font-sans shrink-0">
                               0{idx + 1}
                             </span>
                           </div>
@@ -679,12 +652,12 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                   })()}
                 </div>
 
-                <div className="flex flex-wrap gap-2.5 pt-1 text-xs uppercase tracking-wider font-sans font-semibold">
+                <div className="flex flex-wrap gap-2.5 pt-1 text-xs font-sans font-semibold">
                   <a
                     href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mariage+Anthony+%26+Oph%C3%A9lie&dates=20270619T123000Z/20270620T040000Z&details=Mariage+au+Domaine+des+Vignes+Blanches&location=Domaine+des+Vignes+Blanches,+Provence"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 lg:bg-white lg:deboss-input lg:border-black/[0.05] flex items-center gap-1.5 transition-all text-[11px]"
+                    className="px-4 py-2.5 rounded-[2px] bg-white/10 border border-white/20 lg:bg-white lg:deboss-input lg:border-black/[0.05] flex items-center gap-1.5 transition-all text-[11px]"
                   >
                     <Calendar className="w-3.5 h-3.5 text-white/70 lg:text-[#5C626C]" />
                     Google Calendar
@@ -693,7 +666,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                     href="https://maps.google.com/?q=Domaine+des+Vignes+Blanches+Provence"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 lg:bg-white lg:deboss-input lg:border-black/[0.05] flex items-center gap-1.5 transition-all text-[11px]"
+                    className="px-4 py-2.5 rounded-[2px] bg-white/10 border border-white/20 lg:bg-white lg:deboss-input lg:border-black/[0.05] flex items-center gap-1.5 transition-all text-[11px]"
                   >
                     <MapPin className="w-3.5 h-3.5 text-white/70 lg:text-[#5C626C]" />
                     Localiser
@@ -730,15 +703,12 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
               <div className="absolute bottom-12 left-6 right-6 flex items-end justify-between text-white pointer-events-none">
                 <div>
-                  <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-                    Lookbook
-                  </span>
                   <p className="font-serif italic text-lg text-white/95">
                     {dynamicChapters[3].imageCaption}
                   </p>
                 </div>
                 <div className="flex flex-col items-center gap-1 text-white/80 animate-bounce">
-                  <span className="text-[10px] tracking-widest uppercase font-sans">Cadeaux</span>
+                  <span className="text-xs font-sans">Cadeaux</span>
                   <ChevronDown className="w-4 h-4" />
                 </div>
               </div>
@@ -746,13 +716,8 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
             {/* CONTENU QUI MONTE AU SCROLL : Sans halo blanc opaque sur mobile */}
             <div className="relative z-10 p-4 sm:p-8 lg:p-0">
-              <div className="rounded-3xl p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card lg:shadow-2xl space-y-6">
+              <div className="rounded-[4px] p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card space-y-6">
                 <div className="space-y-2">
-                  <div className="flex items-center gap-3">
-                    <span className="text-xs uppercase tracking-[0.25em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
-                      Attentions
-                    </span>
-                  </div>
 
                   <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal tracking-tight">
                     {config?.giftsTitle || "Cadeaux & Attentions"}
@@ -762,9 +727,9 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                   </p>
                 </div>
 
-                <div className="p-5 sm:p-6 rounded-2xl bg-white/10 border border-white/15 lg:bg-white lg:deboss-input lg:border-black/[0.05] space-y-5">
+                <div className="p-5 sm:p-6 rounded-[4px] bg-white/10 border border-white/15 lg:bg-white lg:deboss-input lg:border-black/[0.05] space-y-5">
                   <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 rounded-2xl bg-white/20 border border-white/20 lg:bg-white lg:shadow-sm lg:border-black/[0.04] flex items-center justify-center shrink-0">
+                    <div className="w-12 h-12 rounded-[4px] bg-white/20 border border-white/20 lg:bg-white lg:border-black/[0.04] flex items-center justify-center shrink-0">
                       <Gift className="w-6 h-6 text-white lg:text-[#121316]" />
                     </div>
                     <div className="space-y-1">
@@ -793,7 +758,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                           href={config.giftsListUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="px-5 py-3 rounded-xl bg-white text-[#121316] text-xs uppercase tracking-wider font-semibold flex items-center justify-center gap-2 cursor-pointer transition-all"
+                          className="px-5 py-3 rounded-[2px] bg-white text-[#121316] text-xs uppercase tracking-wider font-semibold flex items-center justify-center gap-2 cursor-pointer transition-all"
                         >
                           {config?.giftsListLabel || "Consulter notre liste de mariage"}
                           <ExternalLink className="w-3.5 h-3.5" />
@@ -803,10 +768,10 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
                   {config?.giftsBankIban && (
                     <div className="pt-3 border-t border-white/10 lg:border-black/[0.06] text-xs text-white/80 lg:text-[#5C626C] font-sans space-y-1">
-                      <span className="text-[10px] uppercase tracking-wider font-semibold block text-white/60 lg:text-[#949BA5]">
+                      <span className="text-xs font-semibold block text-white/60 lg:text-[#949BA5]">
                         Participation par virement (IBAN) :
                       </span>
-                      <span className="font-mono text-white lg:text-[#121316] text-[11px] block select-all p-2.5 rounded-xl bg-white/10 lg:bg-white shadow-sm border border-white/15 lg:border-black/[0.04]">
+                      <span className="font-mono text-white lg:text-[#121316] text-[11px] block select-all p-2.5 rounded-[2px] bg-white/10 lg:bg-white border border-white/15 lg:border-black/[0.04]">
                         {config.giftsBankIban}
                       </span>
                     </div>
@@ -836,15 +801,12 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
               <div className="absolute bottom-12 left-6 right-6 flex items-end justify-between text-white pointer-events-none">
                 <div>
-                  <span className="text-[10px] font-sans font-semibold tracking-[0.3em] uppercase text-white/75 block mb-1">
-                    Lookbook
-                  </span>
                   <p className="font-serif italic text-lg text-white/95">
                     {dynamicChapters[4]?.imageCaption || "Nous avons hâte de vous retrouver."}
                   </p>
                 </div>
                 <div className="flex flex-col items-center gap-1 text-white/80 animate-bounce">
-                  <span className="text-[10px] tracking-widest uppercase font-sans">Répondre</span>
+                  <span className="text-xs font-sans">Répondre</span>
                   <ChevronDown className="w-4 h-4" />
                 </div>
               </div>
@@ -852,13 +814,8 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
             {/* CONTENU QUI MONTE AU SCROLL : Sans halo blanc opaque sur mobile */}
             <div className="relative z-10 p-4 sm:p-8 lg:p-0">
-              <div className="rounded-3xl p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card lg:shadow-2xl space-y-6">
+              <div className="rounded-[4px] p-6 sm:p-8 bg-black/50 backdrop-blur-xl border border-white/20 text-white lg:bg-white lg:text-[#121316] lg:border-white/90 lg:emboss-card space-y-6">
                 <div className="space-y-2">
-                  <div className="flex items-center gap-3">
-                    <span className="text-xs uppercase tracking-[0.25em] text-white/75 lg:text-[#5C626C] font-semibold font-sans">
-                      Confirmation
-                    </span>
-                  </div>
 
                   <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#121316] font-normal tracking-tight">
                     {config?.rsvpTitle || "Confirmer Votre Présence"}
@@ -870,7 +827,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                 </div>
 
                 {rsvpState?.success ? (
-                  <div className="p-8 sm:p-10 text-center rounded-2xl deboss-input border border-black/[0.05]">
+                  <div className="p-8 sm:p-10 text-center rounded-[4px] deboss-input border border-black/[0.05]">
                     <div className="w-12 h-12 mx-auto rounded-full bg-[#121316] text-white flex items-center justify-center mb-4">
                       <Heart className="w-5 h-5 stroke-[1.5]" />
                     </div>
@@ -887,21 +844,21 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                     className="space-y-5"
                   >
                     {rsvpState?.message && !rsvpState.success && (
-                      <div className="p-3 rounded-xl bg-red-50 text-red-700 text-xs text-center border border-red-200">
+                      <div className="p-3 rounded-[2px] bg-red-50 text-red-700 text-xs text-center border border-red-200">
                         {rsvpState.message}
                       </div>
                     )}
 
                     {/* Présence */}
                     <div className="space-y-2">
-                      <label className="text-[11px] font-semibold tracking-wider uppercase text-[#5C626C]">
+                      <label className="text-xs font-semibold text-[#5C626C]">
                         Serez-vous présents ?
                       </label>
                       <div className="grid grid-cols-2 gap-3">
                         <button
                           type="button"
                           onClick={() => setAttendance("YES")}
-                          className={`py-3.5 px-4 rounded-xl text-xs font-semibold cursor-pointer flex items-center justify-center gap-2 ${
+                          className={`py-3.5 px-4 rounded-[2px] text-xs font-semibold cursor-pointer flex items-center justify-center gap-2 ${
                             attendance === "YES"
                               ? "convex-dark-btn text-white"
                               : "convex-btn text-[#5C626C]"
@@ -913,7 +870,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                         <button
                           type="button"
                           onClick={() => setAttendance("NO")}
-                          className={`py-3.5 px-4 rounded-xl text-xs font-semibold cursor-pointer flex items-center justify-center gap-2 ${
+                          className={`py-3.5 px-4 rounded-[2px] text-xs font-semibold cursor-pointer flex items-center justify-center gap-2 ${
                             attendance === "NO"
                               ? "convex-dark-btn text-white"
                               : "convex-btn text-[#5C626C]"
@@ -930,7 +887,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                     <div className="space-y-2">
                       <label
                         htmlFor="fullName"
-                        className="text-[11px] font-semibold tracking-wider uppercase text-[#5C626C]"
+                        className="text-xs font-semibold text-[#5C626C]"
                       >
                         Nom et Prénom *
                       </label>
@@ -940,14 +897,14 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                         type="text"
                         required
                         placeholder="Ex: Camille Dupont"
-                        className="deboss-input w-full px-4 py-3.5 rounded-xl text-sm font-sans text-[#121316]"
+                        className="deboss-input w-full px-4 py-3.5 rounded-[2px] text-sm font-sans text-[#121316]"
                       />
                     </div>
 
                     <div className="space-y-2">
                       <label
                         htmlFor="email"
-                        className="text-[11px] font-semibold tracking-wider uppercase text-[#5C626C]"
+                        className="text-xs font-semibold text-[#5C626C]"
                       >
                         Adresse e-mail (optionnel)
                       </label>
@@ -956,7 +913,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                         name="email"
                         type="email"
                         placeholder="camille@exemple.com"
-                        className="deboss-input w-full px-4 py-3.5 rounded-xl text-sm font-sans text-[#121316]"
+                        className="deboss-input w-full px-4 py-3.5 rounded-[2px] text-sm font-sans text-[#121316]"
                       />
                     </div>
 
@@ -964,7 +921,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                       <>
                         {/* Nombre d'invités */}
                         <div className="space-y-2">
-                          <label className="text-[11px] font-semibold tracking-wider uppercase text-[#5C626C]">
+                          <label className="text-xs font-semibold text-[#5C626C]">
                             Nombre d&apos;invités (vous inclus)
                           </label>
                           <div className="flex items-center gap-2">
@@ -973,7 +930,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                                 key={count}
                                 type="button"
                                 onClick={() => setGuestsCount(count)}
-                                className={`flex-1 py-3 rounded-xl text-xs font-semibold cursor-pointer transition-all ${
+                                className={`flex-1 py-3 rounded-[2px] text-xs font-semibold cursor-pointer transition-all ${
                                   guestsCount === count
                                     ? "convex-dark-btn text-white"
                                     : "convex-btn text-[#5C626C]"
@@ -988,27 +945,27 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
 
                     {/* Champs par invité supplémentaire */}
                     {Array.from({ length: guestsCount - 1 }, (_, i) => (
-                      <div key={i} className="space-y-2 p-4 rounded-xl border border-black/5">
-                        <p className="text-[11px] font-semibold tracking-wider uppercase text-[#5C626C]">Invité {i + 2}</p>
+                      <div key={i} className="space-y-2 p-4 rounded-[2px] border border-black/5">
+                        <p className="text-xs font-semibold text-[#5C626C]">Invité {i + 2}</p>
                         <input
                           name="guestName"
                           type="text"
                           required
                           placeholder="Nom & prénom"
-                          className="deboss-input w-full px-4 py-3 rounded-xl text-sm font-sans text-[#121316]"
+                          className="deboss-input w-full px-4 py-3 rounded-[2px] text-sm font-sans text-[#121316]"
                         />
                         <input
                           name="guestDiet"
                           type="text"
                           placeholder="Régime ou allergies (optionnel)"
-                          className="deboss-input w-full px-4 py-3 rounded-xl text-sm font-sans text-[#121316]"
+                          className="deboss-input w-full px-4 py-3 rounded-[2px] text-sm font-sans text-[#121316]"
                         />
                       </div>
                     ))}
 
                         {/* Événements */}
                         <div className="space-y-2">
-                          <label className="text-[11px] font-semibold tracking-wider uppercase text-[#5C626C]">
+                          <label className="text-xs font-semibold text-[#5C626C]">
                             Présence aux temps forts
                           </label>
                           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
@@ -1019,7 +976,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                             ].map((evt) => (
                               <label
                                 key={evt.id}
-                                className="deboss-input flex items-center gap-2 p-3 rounded-xl cursor-pointer"
+                                className="deboss-input flex items-center gap-2 p-3 rounded-[2px] cursor-pointer"
                               >
                                 <input
                                   type="checkbox"
@@ -1044,7 +1001,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                     <div className="space-y-1.5">
                       <label
                         htmlFor="loveNote"
-                        className="text-[11px] font-semibold tracking-wider uppercase text-[#5C626C]"
+                        className="text-xs font-semibold text-[#5C626C]"
                       >
                         Un mot pour Anthony & Ophélie
                       </label>
@@ -1053,14 +1010,14 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                         name="loveNote"
                         rows={3}
                         placeholder="Laissez votre message..."
-                        className="deboss-input w-full px-4 py-3 rounded-xl text-sm font-sans text-[#121316] resize-none"
+                        className="deboss-input w-full px-4 py-3 rounded-[2px] text-sm font-sans text-[#121316] resize-none"
                       />
                     </div>
 
                     <button
                       type="submit"
                       disabled={isPending}
-                      className="w-full py-4 rounded-xl convex-dark-btn text-white font-semibold text-xs uppercase tracking-wider cursor-pointer flex items-center justify-center gap-2 disabled:opacity-50"
+                      className="w-full py-4 rounded-[2px] convex-dark-btn text-white font-semibold text-xs uppercase tracking-wider cursor-pointer flex items-center justify-center gap-2 disabled:opacity-50"
                     >
                       {isPending ? (
                         <>
@@ -1083,7 +1040,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                 <div className="pt-2 lg:hidden">
                   <button
                     onClick={() => scrollToChapter("invitation", 0)}
-                    className="w-full py-3.5 rounded-2xl convex-btn text-[#5C626C] text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full py-3.5 rounded-[4px] convex-btn text-[#5C626C] text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <span>Revenir au début</span>
                   </button>

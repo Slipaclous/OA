@@ -129,7 +129,7 @@ export function FullscreenGallery({
             <button
               key={p.src + idx}
               onClick={() => setCurrentIndex(idx)}
-              className={`relative w-12 h-12 rounded-lg overflow-hidden shrink-0 border transition-all cursor-pointer ${
+              className={`relative w-12 h-12 rounded-[2px] overflow-hidden shrink-0 border transition-all cursor-pointer ${
                 currentIndex === idx
                   ? "border-white scale-105 shadow-md"
                   : "border-white/30 opacity-50 hover:opacity-100"
