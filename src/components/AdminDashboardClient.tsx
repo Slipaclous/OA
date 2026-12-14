@@ -31,6 +31,7 @@ interface RsvpItem {
   email: string | null;
   status: "YES" | "NO";
   guestsCount: number;
+  guests: { name: string; diet: string }[];
   events: string[];
   dietaryRestrictions: string | null;
   songSuggestion: string | null;
@@ -117,6 +118,7 @@ export function AdminDashboardClient({
       "Email",
       "Statut",
       "Nombre Convives",
+      "Accompagnants",
       "Événements",
       "Régimes & Allergies",
       "Morceau DJ",
@@ -129,6 +131,7 @@ export function AdminDashboardClient({
       `"${(r.email || "").replace(/"/g, '""')}"`,
       r.status === "YES" ? "Présent" : "Absent",
       r.status === "YES" ? r.guestsCount : 0,
+      `"${r.guests.map((g) => (g.diet ? `${g.name} (${g.diet})` : g.name)).join(", ").replace(/"/g, '""')}"`,
       `"${r.events.join(", ")}"`,
       `"${(r.dietaryRestrictions || "").replace(/"/g, '""')}"`,
       `"${(r.songSuggestion || "").replace(/"/g, '""')}"`,
@@ -441,6 +444,12 @@ export function AdminDashboardClient({
                         <span className="font-serif text-base text-[#121316]">
                           {rsvp.status === "YES" ? `${rsvp.guestsCount} pers.` : "—"}
                         </span>
+                        {rsvp.guests.map((g, i) => (
+                          <p key={i} className="text-[11px] text-[#5C626C]">
+                            {g.name}
+                            {g.diet && ` · ${g.diet}`}
+                          </p>
+                        ))}
                       </td>
                       <td className="py-4 text-xs text-[#5C626C]">
                         {rsvp.events.length > 0

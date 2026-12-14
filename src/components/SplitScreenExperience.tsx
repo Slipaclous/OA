@@ -986,6 +986,26 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                           <input type="hidden" name="guestsCount" value={guestsCount} />
                         </div>
 
+                    {/* Champs par invité supplémentaire */}
+                    {Array.from({ length: guestsCount - 1 }, (_, i) => (
+                      <div key={i} className="space-y-2 p-4 rounded-xl border border-black/5">
+                        <p className="text-[11px] font-semibold tracking-wider uppercase text-[#5C626C]">Invité {i + 2}</p>
+                        <input
+                          name="guestName"
+                          type="text"
+                          required
+                          placeholder="Nom & prénom"
+                          className="deboss-input w-full px-4 py-3 rounded-xl text-sm font-sans text-[#121316]"
+                        />
+                        <input
+                          name="guestDiet"
+                          type="text"
+                          placeholder="Régime ou allergies (optionnel)"
+                          className="deboss-input w-full px-4 py-3 rounded-xl text-sm font-sans text-[#121316]"
+                        />
+                      </div>
+                    ))}
+
                         {/* Événements */}
                         <div className="space-y-2">
                           <label className="text-[11px] font-semibold tracking-wider uppercase text-[#5C626C]">
@@ -1016,39 +1036,7 @@ export function SplitScreenExperience({ config, mediaList = [] }: SplitScreenPro
                           </div>
                         </div>
 
-                        {/* Régimes */}
-                        <div className="space-y-1.5">
-                          <label
-                            htmlFor="dietaryRestrictions"
-                            className="text-[11px] font-semibold tracking-wider uppercase text-[#5C626C]"
-                          >
-                            Régimes ou allergies
-                          </label>
-                          <input
-                            id="dietaryRestrictions"
-                            name="dietaryRestrictions"
-                            type="text"
-                            placeholder="Végétarien, sans gluten..."
-                            className="deboss-input w-full px-4 py-3 rounded-xl text-sm font-sans text-[#121316]"
-                          />
-                        </div>
 
-                        {/* Musique */}
-                        <div className="space-y-1.5">
-                          <label
-                            htmlFor="songSuggestion"
-                            className="text-[11px] font-semibold tracking-wider uppercase text-[#5C626C]"
-                          >
-                            Une chanson pour le DJ
-                          </label>
-                          <input
-                            id="songSuggestion"
-                            name="songSuggestion"
-                            type="text"
-                            placeholder="Artiste - Titre"
-                            className="deboss-input w-full px-4 py-3 rounded-xl text-sm font-sans text-[#121316]"
-                          />
-                        </div>
                       </>
                     )}
 

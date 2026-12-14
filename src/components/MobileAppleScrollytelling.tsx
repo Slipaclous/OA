@@ -576,18 +576,26 @@ export function MobileAppleScrollytelling({
                       <input type="hidden" name="guestsCount" value={guestsCount} />
                     </div>
 
-                    <div className="space-y-1">
-                      <label htmlFor="scrolly-diet" className="text-[11px] font-semibold tracking-wider uppercase text-white/75">
-                        Régimes ou allergies
-                      </label>
-                      <input
-                        id="scrolly-diet"
-                        name="dietaryRestrictions"
-                        type="text"
-                        placeholder="Végétarien, sans gluten..."
-                        className="w-full px-4 py-2.5 rounded-xl text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white"
-                      />
-                    </div>
+                    {/* Champs par invité supplémentaire */}
+                    {Array.from({ length: guestsCount - 1 }, (_, i) => (
+                      <div key={i} className="space-y-2 p-3 rounded-xl border border-white/15">
+                        <p className="text-[11px] font-semibold tracking-wider uppercase text-white/75">Invité {i + 2}</p>
+                        <input
+                          name="guestName"
+                          type="text"
+                          required
+                          placeholder="Nom & prénom"
+                          className="w-full px-4 py-2.5 rounded-xl text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white"
+                        />
+                        <input
+                          name="guestDiet"
+                          type="text"
+                          placeholder="Régime ou allergies (optionnel)"
+                          className="w-full px-4 py-2.5 rounded-xl text-sm font-sans text-white bg-white/10 border border-white/20 focus:outline-none focus:border-white"
+                        />
+                      </div>
+                    ))}
+
                   </>
                 )}
 

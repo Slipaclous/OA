@@ -57,6 +57,7 @@ export default async function AdminPage() {
         email: r.email,
         status: r.status,
         guestsCount: r.guestsCount,
+        guests: Array.isArray(r.guests) ? (r.guests as { name: string; diet: string }[]) : [],
         events: r.events,
         dietaryRestrictions: r.dietaryRestrictions,
         songSuggestion: r.songSuggestion,

@@ -26,6 +26,7 @@ model Rsvp {
   email               String?
   status              AttendanceStatus @default(YES)
   guestsCount         Int              @default(1)
+  guests              Json?            // [{ name, diet }] pour les accompagnants
   events              String[]         @default(["ceremony", "cocktail", "dinner"])
   dietaryRestrictions String?
   songSuggestion      String?

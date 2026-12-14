@@ -29,6 +29,21 @@ export async function submitRsvp(
 
     const parsed = rsvpSchema.safeParse(rawData);
 
+    const guestNames = formData.getAll("guestName").map((v) => String(v).trim());
+    const guestDiets = formData.getAll("guestDiet").map((v) => String(v).trim());
+    const guests = guestNames.map((name, i) => ({ name, diet: guestDiets[i] || "" }));
+
+    if (
+      parsed.success &&
+      parsed.data.status === "YES" &&
+      (guests.length !== parsed.data.guestsCount - 1 || guests.some((g) => g.name.length < 2))
+    ) {
+      return {
+        success: false,
+        message: "Veuillez renseigner le nom de chaque invité.",
+      };
+    }
+
     if (!parsed.success) {
       return {
         success: false,
@@ -43,6 +58,7 @@ export async function submitRsvp(
         email: parsed.data.email || null,
         status: parsed.data.status,
         guestsCount: parsed.data.status === "YES" ? parsed.data.guestsCount : 0,
+        guests: parsed.data.status === "YES" ? guests : [],
         events: parsed.data.status === "YES" ? parsed.data.events : [],
         dietaryRestrictions: parsed.data.dietaryRestrictions || null,
         songSuggestion: parsed.data.songSuggestion || null,
